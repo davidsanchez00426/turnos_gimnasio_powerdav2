@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- JS -->
+    <script defer src="./js/main.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/styles.css">
+    <title>Turnos Gimnasio Powerdav</title>
+</head>
+<body>
+    <h1>Turnos Gimnasio Powerdav</h1>
+    
+    <div>
+        <h2>Cola de espera</h2>
+        <div id="cola"></div>
+        <button id="btn-siguiente">Siguiente</button>
+        <button id="btn-limpiar">Limpiar</button>
+    </div>
+    
+    <div id="agregar-usuario">
+        <h2>Agregar usuario</h2>
+        <input type="text" id="nombre" placeholder="Nombre">
+        <button id="btn-agregar">Agregar</button>
+    </div>
+    
+    <div>
+        <h2>Usuario actual</h2>
+        <div id="actual">Ninguno</div>
+    </div>
+    
+    <div>
+        <h2>Estadisticas</h2>
+        <p>En cola: <span id="total">0</span></p>
+        <p>Atendidos: <span id="atendidos">0</span></p>
+    </div>
+</body>
+</html>

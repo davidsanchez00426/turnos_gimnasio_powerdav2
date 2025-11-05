@@ -1,9 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- JS -->
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- JS - primero funciones.js, luego main.js -->
+    <script defer src="./js/funciones.js"></script>
     <script defer src="./js/main.js"></script>
     <!-- CSS -->
     <link rel="stylesheet" href="./styles/styles.css">
@@ -22,6 +25,15 @@
     <div id="agregar-usuario">
         <h2>Agregar usuario</h2>
         <input type="text" id="nombre" placeholder="Nombre">
+        <select id="maquina">
+            <option value="">Seleccionar máquina</option>
+            <option value="Cinta">Cinta</option>
+            <option value="Bicicleta">Bicicleta</option>
+            <option value="Elíptica">Elíptica</option>
+            <option value="Pesas">Pesas</option>
+            <option value="Remo">Remo</option>
+            <option value="Prensa">Prensa</option>
+        </select>
         <button id="btn-agregar">Agregar</button>
     </div>
     

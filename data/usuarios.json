@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "nombre": "David",
+        "tipo": "regular",
+        "maquina": "Cinta"
+    },
+    {
+        "id": 2,
+        "nombre": "Manuela",
+        "tipo": "vip",
+        "maquina": "Bicicleta"
+    },
+    {
+        "id": 3,
+        "nombre": "Jose",
+        "tipo": "regular",
+        "maquina": "Pesas"
+    },
+    {
+        "id": 4,
+        "nombre": "Pedro",
+        "tipo": "vip",
+        "maquina": "Elíptica"
+    },
+    {
+        "id": 5,
+        "nombre": "Juan",
+        "tipo": "regular",
+        "maquina": "Remo"
+    }
+]
+

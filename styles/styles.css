@@ -32,11 +32,17 @@ button:hover {
     background-color: #333333;
 }
 
-input {
+input, select {
     padding: 8px;
     margin: 5px;
     border: 1px solid #ccc;
     border-radius: 3px;
+    font-size: 14px;
+}
+
+select {
+    cursor: pointer;
+    background-color: white;
 }
 
 #cola {
@@ -48,9 +54,54 @@ input {
 
 .usuario {
     background-color: #e9ecef;
-    padding: 8px;
+    padding: 10px;
     margin: 5px 0;
     border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.usuario span {
+    flex: 1;
+}
+
+.btn-modificar {
+    background-color: #ffc107;
+    color: #000;
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.btn-modificar:hover {
+    background-color: #e0a800;
+}
+
+.btn-cancelar {
+    background-color: #dc3545;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.btn-cancelar:hover {
+    background-color: #c82333;
+}
+
+.btn-rapido {
+    background-color: #28a745;
+}
+
+.btn-rapido:hover {
+    background-color: #218838;
+}
+
+.btn-borrar {
+    background-color: #dc3545;
+}
+
+.btn-borrar:hover {
+    background-color: #c82333;
 }
 
 #actual {
